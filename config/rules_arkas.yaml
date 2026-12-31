@@ -1,0 +1,21 @@
+ruleset:
+  name: "ARKAS_BKU"
+  version: "0.1.0-baseline"
+  effective_from: "TBD"
+  source_profile: "BKU_UMUM_ARKAS"
+
+validation:
+  tolerance_rp: 0
+  blocking_codes: []
+  warn_final_policy: "TBD"
+  check_previous_period: true
+
+number_format:
+  default_locale: "id_ID"
+  decimal_policy: "error"
+
+parser:
+  max_pdf_bytes: 20971520
+  max_pages: 60
+  date_formats:
+    - "%d-%m-%Y"
