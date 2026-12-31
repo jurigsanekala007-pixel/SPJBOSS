@@ -1,9 +1,9 @@
 # Laporan Baseline B7 — Verifikasi Lokal SPJBOS
 
-**Produk:** SPJBOS — Sistem Terpadu Administrasi SPJ BOS/BOSP  
-**Increment:** B7 — `verify_local.py` penuh dan laporan baseline  
-**Tanggal:** 31 Desember 2026  
-**Status:** Baseline lokal terverifikasi; bukan opini audit eksternal  
+**Produk:** SPJBOS — Sistem Terpadu Administrasi SPJ BOS/BOSP
+**Increment:** B7 — `verify_local.py` penuh dan laporan baseline
+**Tanggal:** 31 Desember 2026
+**Status:** Baseline lokal terverifikasi; bukan opini audit eksternal
 **Aturan:** `doc/VALIDATION_BUSINESS_RULES.md` v1.0 draft, `config/rules_arkas.yaml` `0.1.0-baseline`
 
 ---
