@@ -8,4 +8,5 @@ venv/
 *.db-shm
 output/
 bahan pelatihan app/
+doc/
 .env
