@@ -9,4 +9,5 @@ venv/
 output/
 bahan pelatihan app/
 doc/
+*.local.json
 .env

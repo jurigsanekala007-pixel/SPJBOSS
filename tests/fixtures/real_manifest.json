@@ -1,0 +1,242 @@
+{
+  "manifest_version": 1,
+  "dataset": "local_reference_training",
+  "sensitivity": "restricted_local_only",
+  "ruleset_version": "0.1.0-baseline",
+  "note": "Original files and private metadata are not part of the public repository.",
+  "fixtures": [
+    {
+      "path": "bahan pelatihan app/BKU AGUSTUS 26.pdf",
+      "size_bytes": 520674,
+      "sha256": "889a649055b69af7943b0e165ba3c299da51aa400f8f778045cac82dfe573092",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 3,
+      "period": "2026-08",
+      "fixture_id": "bku_umum_2026_08",
+      "role": "golden",
+      "expected": {
+        "rows": 36,
+        "total_in": 61479200,
+        "total_out": 16969500,
+        "saldo_akhir": 44509700
+      }
+    },
+    {
+      "path": "bahan pelatihan app/BKU APRIL 26.pdf",
+      "size_bytes": 577682,
+      "sha256": "3d758a0ff96d74c68e62a3dd9ff3103e6869bbece5544f05e6b02562ec90361e",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 4,
+      "period": "2026-04",
+      "fixture_id": "bku_umum_2026_04",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU BANPEM 26.pdf",
+      "size_bytes": 500109,
+      "sha256": "dcb0b99c7eb22be5caabc5c8c45133b7cc64dda2e99f986ffa13f67ced0fc686",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 2,
+      "period": "2026-11",
+      "duplicate_period_group": "2026-11",
+      "fixture_id": "bku_umum_2026_11_02",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU DESEMBER 26.pdf",
+      "size_bytes": 600443,
+      "sha256": "94e997ebb9a1d8960d81b5d470ec9e245d9baebb2f900f4b1b02b1ae1ca0b257",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 6,
+      "period": "2026-12",
+      "fixture_id": "bku_umum_2026_12",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU FEBRUARI  26.pdf",
+      "size_bytes": 573407,
+      "sha256": "2b15a2cc97aecc55d9340980b11c4499e26fc7aa45554694e22dfad44a95704c",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 3,
+      "period": "2026-02",
+      "fixture_id": "bku_umum_2026_02",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU JANAURI 26.pdf",
+      "size_bytes": 541702,
+      "sha256": "4cdb946a3e503e7a76f0159b980dedc0084460ba4993dfc45fedcbcbed540547",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 4,
+      "period": "2026-01",
+      "fixture_id": "bku_umum_2026_01",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU JULI 26.pdf",
+      "size_bytes": 494356,
+      "sha256": "fc4f43a0917966e0bec78df62c2285bf91a76a2473c8d30ce4aa82c127164a5f",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 1,
+      "period": "2026-07",
+      "fixture_id": "bku_umum_2026_07",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU JUNI 26.pdf",
+      "size_bytes": 583717,
+      "sha256": "3a513fd78d492ca498cf8ac3bf7fac8eff122a3cab209bd5743cd993a6ebcd9c",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 4,
+      "period": "2026-06",
+      "fixture_id": "bku_umum_2026_06",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU MARET  26.pdf",
+      "size_bytes": 582816,
+      "sha256": "146908588e8385e307bccd7a0eb36e24e8ac76308aa3dfeb6b8684dff58f2da8",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 4,
+      "period": "2026-03",
+      "fixture_id": "bku_umum_2026_03",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU MEI 26.pdf",
+      "size_bytes": 579985,
+      "sha256": "a280bb6d128969389581d29c37bc784430c98594fe10a0fecf46ef5dc27b304d",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 4,
+      "period": "2026-05",
+      "fixture_id": "bku_umum_2026_05",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU NOVEMBER 26.pdf",
+      "size_bytes": 525263,
+      "sha256": "02d4aab4d31e84787ff56d699cc10fa94b39d17f68041a121cb119b82595c867",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 3,
+      "period": "2026-11",
+      "duplicate_period_group": "2026-11",
+      "fixture_id": "bku_umum_2026_11",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU OKTOBER 26.pdf",
+      "size_bytes": 534330,
+      "sha256": "a27caef63b9db2419e3b11b66ebe84ac550b1a717ccd785be71390ec8f27159f",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 4,
+      "period": "2026-10",
+      "fixture_id": "bku_umum_2026_10",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/BKU SEPTEMBER 26.pdf",
+      "size_bytes": 534226,
+      "sha256": "9e85e08537cb4ccca8b6f8794b2451fabec60147272c5e38296355d2cbc30142",
+      "kind": "bku_umum_arkas",
+      "profile": "BKU_UMUM_ARKAS",
+      "page_count": 4,
+      "period": "2026-09",
+      "fixture_id": "bku_umum_2026_09",
+      "role": "golden",
+      "expected": {
+        "rows": 57,
+        "total_in": 49540900,
+        "total_out": 13151000,
+        "saldo_akhir": 36389900
+      }
+    },
+    {
+      "path": "bahan pelatihan app/bku-pajak-1.pdf",
+      "size_bytes": 295527,
+      "sha256": "3e4928b806081ccdaf9b97a1b810cde6363054783e0bfd33e36a9d6524fb24a9",
+      "fixture_id": "bku_pajak_2026_01",
+      "kind": "bku_pajak_arkas",
+      "profile": "BKU_PAJAK_ARKAS",
+      "period": "2026-01",
+      "page_count": 2,
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/bku-pajak-2.pdf",
+      "size_bytes": 300222,
+      "sha256": "62865457fabc0620e8ba5ef821a2aadf09c11f903f6cbd9b0b0e42e7a545ad26",
+      "fixture_id": "bku_pajak_2026_02",
+      "kind": "bku_pajak_arkas",
+      "profile": "BKU_PAJAK_ARKAS",
+      "period": "2026-02",
+      "page_count": 2,
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/bku-pajak-3.pdf",
+      "size_bytes": 297808,
+      "sha256": "a57c5e93bafbbafd817c1a1a9faf3867d239f58ac3dffa07e2e3f6512f8d154f",
+      "fixture_id": "bku_pajak_2026_03",
+      "kind": "bku_pajak_arkas",
+      "profile": "BKU_PAJAK_ARKAS",
+      "period": "2026-03",
+      "page_count": 2,
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/bku-pajak-4.pdf",
+      "size_bytes": 298894,
+      "sha256": "9af9b1495f93d02f9063a77a8a864df327db15f1cb31e0cd4c959b11f5b9de25",
+      "fixture_id": "bku_pajak_2026_04",
+      "kind": "bku_pajak_arkas",
+      "profile": "BKU_PAJAK_ARKAS",
+      "period": "2026-04",
+      "page_count": 2,
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/bku-pajak-5.pdf",
+      "size_bytes": 322751,
+      "sha256": "8502c393a044aad2ab274d65a30efd78587f484450893de143b3fb91ea66d201",
+      "fixture_id": "bku_pajak_2026_05",
+      "kind": "bku_pajak_arkas",
+      "profile": "BKU_PAJAK_ARKAS",
+      "period": "2026-05",
+      "page_count": 2,
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/DOKUMEN PBJ LINKED - 2026.xlsx",
+      "size_bytes": 269970,
+      "sha256": "cdf006cd4ef6644f9e9a96a9021761b4d8c0ba7ee2b92d8c152c3c3458796a5f",
+      "fixture_id": "pbj_workbook_2026",
+      "kind": "pbj_workbook",
+      "profile": "PBJ_XLSX",
+      "period": "2026",
+      "role": "regression"
+    },
+    {
+      "path": "bahan pelatihan app/PAJAK JAN-MEI 2026.pdf",
+      "size_bytes": 116694,
+      "sha256": "98c74993baf03622636edd20f7aa8e87ffeabb3e61de6dd055721de713175572",
+      "fixture_id": "pos_tax_receipts_2026_01_05",
+      "kind": "pos_tax_receipt_text",
+      "profile": "POS_TAX_RECEIPT_TEXT",
+      "period": "2026-01..2026-05",
+      "page_count": 47,
+      "role": "regression"
+    }
+  ]
+}

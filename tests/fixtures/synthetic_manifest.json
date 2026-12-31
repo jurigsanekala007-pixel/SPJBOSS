@@ -1,0 +1,133 @@
+{
+  "generator": "scripts/generate_synthetic_fixtures.py",
+  "fixtures": [
+    {
+      "path": "synthetic/synthetic_valid_single.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "BKU valid satu halaman",
+      "expected": "parse_ok",
+      "size_bytes": 2735,
+      "sha256": "aef17e1227aaf29611fa1f406d5b502c84213d5cb2d3caf8ad398ee0eb056f76",
+      "expected_rows": 6
+    },
+    {
+      "path": "synthetic/synthetic_multipage.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "Multi-halaman, repeated numeric header, multiline kode rekening",
+      "expected": "parse_ok",
+      "size_bytes": 5083,
+      "sha256": "14c96feb1cd6be11f5cfce04fc479005935305750636ec037a43287d9c74e340",
+      "expected_rows": 21
+    },
+    {
+      "path": "synthetic/synthetic_opening_positive.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "Saldo awal lebih dari nol",
+      "expected": "parse_ok",
+      "size_bytes": 2357,
+      "sha256": "0d882e6f0638100afc18cc38ea4b7093550f1a6378aaf0f69bf5cb3f119efdfb",
+      "expected_rows": 2
+    },
+    {
+      "path": "synthetic/synthetic_anomaly.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "Duplikat bukti, gap, kode kosong/tidak dikenal, tanggal luar periode, row-side, formula string",
+      "expected": "validation_anomaly",
+      "size_bytes": 3027,
+      "sha256": "e6573520eee8b49112b73bebae562f77d9d1ac0fa49fab4d68f7cd06d795c17e",
+      "expected_rows": 8
+    },
+    {
+      "path": "synthetic/synthetic_edge_rows.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "Baris lanjutan, mutasi kas/bank, tanpa nomor bukti, nominal negatif/tanda kurung, nol informatif",
+      "expected": "parse_ok",
+      "size_bytes": 3282,
+      "sha256": "f69c6209a8bf3e15667da3de6a314b164ee2783d4b9d36caf2c2f462b3750e58",
+      "expected_rows": 11
+    },
+    {
+      "path": "synthetic/synthetic_tax_cross_period.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "Pajak lintas tanggal, jenis, dan bulan",
+      "expected": "parse_ok",
+      "size_bytes": 2687,
+      "sha256": "4b594bb181ab1563cb15ecbedb51913ea74936b9f94bbaf5e2a8dcae90c5041c",
+      "expected_rows": 5
+    },
+    {
+      "path": "synthetic/synthetic_columns_7.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "Tabel 7 kolom",
+      "expected": "column_variant",
+      "size_bytes": 2280,
+      "sha256": "097e6906da27dfb596f2945e5c8f9eccbbb97edfead9f6c876d77039e1a6b1d7",
+      "expected_rows": 2
+    },
+    {
+      "path": "synthetic/synthetic_header_reordered.pdf",
+      "kind": "synthetic_bku",
+      "purpose": "Header halaman kedua berubah urutan",
+      "expected": "parse_ok",
+      "size_bytes": 5147,
+      "sha256": "bf5f0866a798abdfa659ebad10fe8647be562957891dcc1a80acaf2567b3149f",
+      "expected_rows": 21
+    },
+    {
+      "path": "synthetic/malformed_not_pdf.pdf",
+      "kind": "malformed",
+      "purpose": "Non-PDF",
+      "expected": "reject",
+      "size_bytes": 10,
+      "sha256": "171dd0ad19a2fdc4be7de37f93407098bef69f3089efd8491be3cec04bcbe6cb"
+    },
+    {
+      "path": "synthetic/malformed_empty.pdf",
+      "kind": "malformed",
+      "purpose": "File kosong",
+      "expected": "reject",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "synthetic/malformed_truncated.pdf",
+      "kind": "malformed",
+      "purpose": "PDF terpotong",
+      "expected": "reject",
+      "size_bytes": 911,
+      "sha256": "6a22bfb66e66b60b9e41cbd572aa167ec9f9953ac97f34dadaba4b006344e7dc"
+    },
+    {
+      "path": "synthetic/malformed_scan_only.pdf",
+      "kind": "malformed",
+      "purpose": "PDF tanpa text layer",
+      "expected": "reject",
+      "size_bytes": 1331,
+      "sha256": "d85155acb16c065d200bb1ad347868b6e49f04bebef7b1367e18ec9cc13655df"
+    },
+    {
+      "path": "synthetic/malformed_corrupt.pdf",
+      "kind": "malformed",
+      "purpose": "Header PDF valid tetapi struktur rusak",
+      "expected": "reject",
+      "size_bytes": 30,
+      "sha256": "3e67ad834f3906f11c0f58889bbf456c310f36d6896b923d79f6c61d48e89aca"
+    },
+    {
+      "path": "synthetic/malformed_broken_table.pdf",
+      "kind": "malformed",
+      "purpose": "Teks tabel tanpa garis/struktur tabel",
+      "expected": "parse_warn_or_reject",
+      "size_bytes": 1827,
+      "sha256": "38db73d4e67a1970e81e7510c44845ad9d4bbed267d949f015e906f73610c07c"
+    },
+    {
+      "path": "synthetic/legacy_documents.sqlite",
+      "kind": "legacy_db",
+      "purpose": "SQLite dokumen legacy",
+      "expected": "migration_fixture",
+      "size_bytes": 16384,
+      "sha256": "a84fa4e002750c14b4980864c214e2902dfd8fd1ba39dcd1b67e18fd2096f3d1"
+    }
+  ]
+}
