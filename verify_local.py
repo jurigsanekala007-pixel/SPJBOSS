@@ -1,21 +1,17 @@
-from pathlib import Path
-
-import yaml
-
-ROOT = Path(__file__).resolve().parent
-CONFIG_PATH = ROOT / "config" / "rules_arkas.yaml"
+from src.config_loader import load_config, rules_hash
+from src.contracts import Finding, RunResult
+from src.sanitizers import parse_amount
+from src.schemas import FindingStage, Severity, ValidationStatus
 
 
 def main() -> int:
-    from src.contracts import Finding, RunResult
-    from src.schemas import FindingStage, Severity, ValidationStatus
-
-    config = yaml.safe_load(CONFIG_PATH.read_text(encoding="utf-8"))
-    assert isinstance(config, dict)
+    config = load_config()
     assert config["ruleset"]["name"] == "ARKAS_BKU"
+    assert len(rules_hash(config)) == 64
     assert ValidationStatus.PASS.value == "PASS"
     assert Severity.WARNING.value == "WARNING"
     assert FindingStage.PARSER.value == "PARSER"
+    assert parse_amount("1.234.567") == 1234567
     assert Finding and RunResult
     print("verify_local: scaffold OK")
     return 0
