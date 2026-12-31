@@ -57,3 +57,4 @@ class RunResult:
     warnings: list[Finding] = field(default_factory=list)
     errors: list[Finding] = field(default_factory=list)
     output_refs: list[str] = field(default_factory=list)
+    processed_at: str | None = None
